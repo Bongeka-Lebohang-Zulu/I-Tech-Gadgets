@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmed - i-Tech Gadgets Online</title>
+    <!-- External CSS stylesheet linked to all pages  -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Site Header  -->
+    <header>
+
+        <!-- Row 1: logo + brand name (left) | cart button (right) -->
+        <div class="header-top">
+
+            <!-- Logo and brand name link back to home -->
+            <a href="index.html" class="header-brand">
+                <div class="header-logo-frame">
+                    <img src="TechStore/images/i-tech.png" alt="i-Tech Gadgets Logo">
+                </div>
+                <div class="header-brand-text">
+                    <span class="header-brand-name">i-Tech</span>
+                    <span class="header-brand-sub">Gadgets Online</span>
+                </div>
+            </a>
+
+            <!-- Cart button — pill style with SVG icon -->
+            <a href="cart.html" class="header-cart">
+                <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                Cart
+            </a>
+
+        </div>
+
+        <!-- Row 2: main navigation — underline hover effect via CSS -->
+        <nav class="header-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="brands.html">Featured Brands</a>
+            <a href="products.html">Product Category</a>
+            <a href="wishlist.html" class="nav-wishlist">&#9829; Wishlist</a>
+            <a href="contact.html">Contact Us</a>
+
+        </nav>
+
+    </header>
+
+    <!-- ===== Main Content ===== -->
+    <main>
+        <!-- Order confirmation page shown after successful checkout -->
+        <section>
+            <div class="confirmation-box">
+                <div class="checkmark">&#10003;</div>
+                <h2>Order Confirmed!</h2>
+                <p>
+                    Thank you for shopping at i-Tech Gadgets Online.<br>
+                    Your order has been placed successfully and will be delivered within 3&ndash;5 business days.
+                    A confirmation email will be sent to you shortly.
+                </p>
+                <a href="index.html" class="btn-primary">Continue Shopping</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer>
+        <p>&copy; 2026 iTech Gadget Store</p>
+    </footer>
+
+</body>
+</html>

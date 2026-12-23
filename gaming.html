@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaming - i-Tech Gadgets Online</title>
+    <!-- External CSS stylesheet linked to all pages -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Site Header -->
+    <header>
+
+        <!-- Row 1: logo + brand name (left) | cart button (right) -->
+        <div class="header-top">
+
+            <!-- Logo and brand name link back to home -->
+            <a href="index.html" class="header-brand">
+                <div class="header-logo-frame">
+                    <img src="TechStore/images/i-tech.png" alt="i-Tech Gadgets Logo">
+                </div>
+                <div class="header-brand-text">
+                    <span class="header-brand-name">i-Tech</span>
+                    <span class="header-brand-sub">Gadgets Online</span>
+                </div>
+            </a>
+
+            <!-- Cart button — pill style with SVG icon -->
+            <a href="cart.html" class="header-cart">
+                <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                Cart
+            </a>
+
+        </div>
+
+        <!-- Row 2: main navigation — underline hover effect via CSS -->
+        <nav class="header-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="brands.html">Featured Brands</a>
+            <a href="products.html">Product Category</a>
+            <a href="wishlist.html" class="nav-wishlist">&#9829; Wishlist</a>
+            <a href="contact.html">Contact Us</a>
+   
+        </nav>
+
+    </header>
+
+    <!-- ===== Main Content ===== -->
+    <main>
+        <!-- Gaming accessories listing using Flexbox grid -->
+        <section>
+            <h2 class="section-title">&#127918; Gaming Accessories</h2>
+            <span class="divider"></span>
+            <p class="page-intro">Nintendo Switch 2 gear &mdash; play at home or on the go.</p>
+
+            <div class="product-grid">
+
+                <!-- Nintendo Switch 2 Console card -->
+                <div class="card">
+                    <img src="TechStore/images/nintendo.png" alt="Nintendo Switch 2 Console">
+                    <h3>Nintendo Switch 2 Console</h3>
+                    <p>NVIDIA T239 &bull; 7.9" LCD &bull; 4K output</p>
+                    <div class="star-rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="review-count">4.7 &middot; 27 reviews</p>
+                    <a href="console.html" class="btn">View</a>
+                </div>
+
+                <!-- Controller card -->
+                <div class="card">
+                    <img src="TechStore/images/controller.jpg" alt="Nintendo Switch Pro Controller">
+                    <h3>Nintendo Switch Pro Controller</h3>
+                    <p>HD Rumble &bull; Motion Controls &bull; 40hr battery</p>
+                    <div class="star-rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="review-count">4.9 &middot; 7 reviews</p>
+                    <a href="controller.html" class="btn">View</a>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer>
+        <p>&copy; 2026 iTech Gadget Store</p>
+    </footer>
+
+</body>
+</html>

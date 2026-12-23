@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MacBook Air 15 - i-Tech Gadgets Online</title>
+    <!-- External CSS stylesheet linked to all pages -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!--Site Header-->
+    <header>
+
+        <!-- Row 1: logo + brand name (left) | cart button (right) -->
+        <div class="header-top">
+
+            <!-- Logo and brand name link back to home -->
+            <a href="index.html" class="header-brand">
+                <div class="header-logo-frame">
+                    <img src="TechStore/images/i-tech.png" alt="i-Tech Gadgets Logo">
+                </div>
+                <div class="header-brand-text">
+                    <span class="header-brand-name">i-Tech</span>
+                    <span class="header-brand-sub">Gadgets Online</span>
+                </div>
+            </a>
+
+            <!-- Cart button — pill style with SVG icon -->
+            <a href="cart.html" class="header-cart">
+                <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                Cart
+            </a>
+
+        </div>
+
+        <!-- Row 2: main navigation — underline hover effect via CSS -->
+        <nav class="header-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="brands.html">Featured Brands</a>
+            <a href="products.html">Product Category</a>
+            <a href="wishlist.html" class="nav-wishlist">&#9829; Wishlist</a>
+            <a href="contact.html">Contact Us</a>
+  
+        </nav>
+
+    </header>
+
+    <!-- ===== Main Content ===== -->
+    <main>
+        <!-- Product detail page — uses .product-detail card from styles.css -->
+        <section>
+            <h2 class="section-title">Apple MacBook Air 15"</h2>
+            <span class="divider"></span>
+
+            <div class="product-detail">
+                <img src="TechStore/images/laptop1.webp" alt="Apple MacBook Air 15"">
+                <h3>Apple MacBook Air 15"</h3>
+                <div class="price">R 29,999.00</div>
+                <ul>
+                    <li>Apple M4 chip</li>
+                    <li>10-core GPU</li>
+                    <li>15.3-inch LED-backlit Liquid Retina display</li>
+                    <li>Up to 18 hours of battery life</li>
+                    <li>32GB unified memory available</li>
+                    <li>Available in Midnight</li>
+                    <li>12MP Center Stage camera</li>
+                </ul>
+                <button class="btn">Add to Cart</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer>
+        <p>&copy; 2026 iTech Gadget Store</p>
+    </footer>
+
+</body>
+</html>

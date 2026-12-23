@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>i-Tech Gadgets Online</title>
+    <!-- External CSS stylesheet linked-->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Site Header -->
+    <header>
+
+        <!-- Row 1: logo + brand name (left) | cart button (right) -->
+        <div class="header-top">
+
+            <!-- Logo and brand name link back to home -->
+            <a href="index.html" class="header-brand">
+                <div class="header-logo-frame">
+                    <img src="TechStore/images/i-tech.png" alt="i-Tech Gadgets Logo">
+                </div>
+                <div class="header-brand-text">
+                    <span class="header-brand-name">i-Tech</span>
+                    <span class="header-brand-sub">Gadgets Online</span>
+                </div>
+            </a>
+
+            <!-- Cart button — pill style with SVG icon -->
+            <a href="cart.html" class="header-cart">
+                <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                Cart
+            </a>
+
+        </div>
+
+        <!-- Row 2: main navigation — underline hover effect via CSS -->
+        <nav class="header-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="brands.html">Featured Brands</a>
+            <a href="products.html">Product Category</a>
+            <a href="wishlist.html" class="nav-wishlist">&#9829; Wishlist</a>
+            <a href="contact.html">Contact Us</a>
+            
+        </nav>
+
+    </header>
+
+    <!-- ===== Main Content ===== -->
+    <main>
+
+        <!-- Hero / Bestsellers section -->
+        <section>
+            <h1 class="section-title">Welcome to i-Tech Gadgets Online</h1>
+            <span class="divider"></span>
+            <h2>Bestsellers</h2>
+            <p class="page-intro">Explore our top-of-the-range devices</p>
+
+            <!-- Product cards laid out with Flexbox via .product-grid class -->
+            <div class="product-grid">
+
+                <!-- iPhone 15 card -->
+                <div class="card">
+                    <img src="TechStore/images/iphone15.jpg" alt="iPhone 15">
+                    <div>&#9889;</div>
+                    <h3>iPhone 15</h3>
+                    <p>Next-gen processing power</p>
+                    <a href="iphone15.html" class="btn">View</a>
+                    <button class="btn">Add to Cart</button>
+                </div>
+
+                <!-- MacBook Air card -->
+                <div class="card">
+                    <img src="TechStore/images/laptop1.webp" alt="Apple MacBook Air 15 Laptop">
+                    <div>&#9889;</div>
+                    <h3>Apple MacBook Air 15" Laptop</h3>
+                    <p>Ultra fast, efficient and A-level performance</p>
+                    <a href="macbook15.html" class="btn">View</a>
+                    <button class="btn">Add to Cart</button>
+                </div>
+
+                <!-- Nintendo Switch 2 card -->
+                <div class="card">
+                    <img src="TechStore/images/nintendo.png" alt="Nintendo Switch 2 Console">
+                    <div>&#9889;</div>
+                    <h3>Nintendo Switch 2 Console</h3>
+                    <p>Ultra fast interface. Performance is key</p>
+                    <a href="console.html" class="btn">View</a>
+                    <button class="btn">Add to Cart</button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===== Video Clips Section (Tutorial 3 Requirement: 2 video clips on Home Page) ===== -->
+        <!-- Two video clips embedded using the HTML5 video element -->
+        <section class="video-section alt-bg">
+            <h2 class="section-title">Watch Our Products in Action</h2>
+            <span class="divider"></span>
+            <p class="page-intro">See what makes our gadgets stand out</p>
+
+            <div class="video-grid">
+
+                <!-- Video 1: iPhone showcase -->
+                <div class="video-wrapper">
+                    <h3> iPhone 16 &mdash; A Look Inside</h3>
+                    <video controls poster="TechStore/images/iphone16.jpg">
+                        <source src="TechStore/videos/iphone16.mp4" type="video/mp4">
+                        Your browser does not support the HTML5 video tag.
+                    </video>
+                </div>
+
+                <!-- Video 2: Nintendo showcase -->
+                <div class="video-wrapper">
+                    <h3> Nintendo Switch 2 Console &mdash; Power Meets Design</h3>
+                    <video controls poster="TechStore/images/nintendo.png">
+                        <source src="TechStore/videos/nintendo.mp4" type="video/mp4">
+                        Your browser does not support the HTML5 video tag.
+                    </video>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer>
+        <p>&copy; 2026 iTech Gadget Store</p>
+    </footer>
+
+</body>
+</html>

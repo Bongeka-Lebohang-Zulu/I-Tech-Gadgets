@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laptops - i-Tech Gadgets Online</title>
+    <!-- External CSS stylesheet linked to all pages -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!--Site Header-->
+    <header>
+
+        <!-- Row 1: logo + brand name (left) | cart button (right) -->
+        <div class="header-top">
+
+            <!-- Logo and brand name link back to home -->
+            <a href="index.html" class="header-brand">
+                <div class="header-logo-frame">
+                    <img src="TechStore/images/i-tech.png" alt="i-Tech Gadgets Logo">
+                </div>
+                <div class="header-brand-text">
+                    <span class="header-brand-name">i-Tech</span>
+                    <span class="header-brand-sub">Gadgets Online</span>
+                </div>
+            </a>
+
+            <!-- Cart button — pill style with SVG icon -->
+            <a href="cart.html" class="header-cart">
+                <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                Cart
+            </a>
+
+        </div>
+
+        <!-- Row 2: main navigation — underline hover effect via CSS -->
+        <nav class="header-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="brands.html">Featured Brands</a>
+            <a href="products.html">Product Category</a>
+            <a href="wishlist.html" class="nav-wishlist">&#9829; Wishlist</a>
+            <a href="contact.html">Contact Us</a>
+
+        </nav>
+
+    </header>
+
+    <!-- ===== Main Content ===== -->
+    <main>
+        <!-- Laptops product listing using Flexbox grid -->
+        <section>
+            <h2 class="section-title">Featured Laptops</h2>
+            <span class="divider"></span>
+            <p class="page-intro">Apple MacBooks &mdash; lightweight powerhouses built for creativity and productivity.</p>
+
+            <div class="product-grid">
+
+                <!-- MacBook Air 15 card -->
+                <div class="card">
+                    <img src="TechStore/images/laptop1.webp" alt="Apple MacBook Air 15">
+                    <h3>Apple MacBook Air 15"</h3>
+                    <p>M4 chip &bull; 10-core GPU &bull; Up to 18hrs battery</p>
+                    <div class="star-rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="review-count">5.0 &middot; 46 reviews</p>
+                    <a href="macbook15.html" class="btn">View</a>
+                </div>
+
+                <!-- MacBook Pro 16 card -->
+                <div class="card">
+                    <img src="TechStore/images/macbookpro.webp" alt="Apple MacBook Pro 16">
+                    <h3>Apple MacBook Pro 16"</h3>
+                    <p>M5 Pro chip &bull; 20-core GPU &bull; Up to 24hrs battery</p>
+                    <div class="star-rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="review-count">5.0 &middot; 3 reviews</p>
+                    <a href="mackbook16.html" class="btn">View</a>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer>
+        <p>&copy; 2026 iTech Gadget Store</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smartphones - i-Tech Gadgets Online</title>
+    <!-- External CSS stylesheet linked to all pages -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Site Header  -->
+    <header>
+
+        <!-- Row 1: logo + brand name (left) | cart button (right) -->
+        <div class="header-top">
+
+            <!-- Logo and brand name link back to home -->
+            <a href="index.html" class="header-brand">
+                <div class="header-logo-frame">
+                    <img src="TechStore/images/i-tech.png" alt="i-Tech Gadgets Logo">
+                </div>
+                <div class="header-brand-text">
+                    <span class="header-brand-name">i-Tech</span>
+                    <span class="header-brand-sub">Gadgets Online</span>
+                </div>
+            </a>
+
+            <!-- Cart button — pill style with SVG icon -->
+            <a href="cart.html" class="header-cart">
+                <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                Cart
+            </a>
+
+        </div>
+
+        <!-- Row 2: main navigation — underline hover effect via CSS -->
+        <nav class="header-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="brands.html">Featured Brands</a>
+            <a href="products.html">Product Category</a>
+            <a href="wishlist.html" class="nav-wishlist">&#9829; Wishlist</a>
+            <a href="contact.html">Contact Us</a>
+            
+        </nav>
+
+    </header>
+
+    <!-- ===== Main Content ===== -->
+    <main>
+        <!-- Smartphones product listing using Flexbox grid -->
+        <section>
+            <h2 class="section-title">Featured Smartphones</h2>
+            <span class="divider"></span>
+            <p class="page-intro">Apple iPhones &mdash; premium design, exceptional cameras, and the latest chips.</p>
+
+            <div class="product-grid">
+
+                <!-- iPhone 15 card -->
+                <div class="card">
+                    <img src="TechStore/images/iphone15.webp" alt="iPhone 15">
+                    <h3>Apple iPhone 15</h3>
+                    <p>A16 Bionic &bull; 48MP Camera &bull; USB-C</p>
+                    <!-- Star rating display -->
+                    <div class="star-rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="review-count">4.8 &middot; 41 reviews</p>
+                    <a href="iphone15.html" class="btn">View</a>
+                </div>
+
+                <!-- iPhone 16 card -->
+                <div class="card">
+                    <img src="TechStore/images/iphone16.webp" alt="iPhone 16">
+                    <h3>Apple iPhone 16</h3>
+                    <p>A18 Bionic &bull; Camera Control &bull; Action Button</p>
+                    <div class="star-rating">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+                    <p class="review-count">4.1 &middot; 23 reviews</p>
+                    <a href="iphone16.html" class="btn">View</a>
+                </div>
+
+                <!-- iPhone 17 card -->
+                <div class="card">
+                    <img src="TechStore/images/iphone17.webp" alt="iPhone 17">
+                    <h3>Apple iPhone 17</h3>
+                    <p>A19 Bionic &bull; ProMotion 120Hz &bull; 24MP Selfie</p>
+                    <div class="star-rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="review-count">5.0 &middot; 11 reviews</p>
+                    <a href="iphone17.html" class="btn">View</a>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer>
+        <p>&copy; 2026 iTech Gadget Store</p>
+    </footer>
+
+</body>
+</html>

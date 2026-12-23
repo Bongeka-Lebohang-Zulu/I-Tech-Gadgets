@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Featured Brands - i-Tech Gadgets Online</title>
+    <!-- External CSS stylesheet linked to all pages -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Site Header -->
+    <header>
+
+        <div class="header-top">
+
+            <!-- Logo and brand name link back to home -->
+            <a href="index.html" class="header-brand">
+                <div class="header-logo-frame">
+                    <img src="TechStore/images/i-tech.png" alt="i-Tech Gadgets Logo">
+                </div>
+                <div class="header-brand-text">
+                    <span class="header-brand-name">i-Tech</span>
+                    <span class="header-brand-sub">Gadgets Online</span>
+                </div>
+            </a>
+
+            <!-- Cart button — pill style with SVG icon -->
+            <a href="cart.html" class="header-cart">
+                <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                Cart
+            </a>
+
+        </div>
+
+        <!-- Main navigation — underline hover effect via CSS -->
+        <nav class="header-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="brands.html">Featured Brands</a>
+            <a href="products.html">Product Category</a>
+            <a href="wishlist.html" class="nav-wishlist">&#9829; Wishlist</a>
+            <a href="contact.html">Contact Us</a>
+  
+        </nav>
+
+    </header>
+
+    <!-- ===== Main Content ===== -->
+    <main>
+        <!-- Featured brands section using Flexbox -->
+        <!-- Links to brand websites give customers more context about featured brands -->
+        <section>
+            <h2 class="section-title">Featured Brands</h2>
+            <span class="divider"></span>
+            <p class="page-intro">We partner exclusively with the world's most trusted technology brands.</p>
+
+            <div class="brands-grid">
+
+                <!-- Apple brand card -->
+                <div class="brand-card">
+                    <img src="TechStore/images/apple.png" alt="Apple logo">
+                    <h3>Apple Inc.</h3>
+                    <p>Makers of iPhone, MacBook, iPad, and more. Synonymous with premium design and performance.</p>
+                    <a href="https://www.apple.com/za/" class="btn" target="_blank" rel="noopener noreferrer">Visit apple.com</a>
+                </div>
+
+                <!-- Nintendo brand card -->
+                <div class="brand-card">
+                    <img src="TechStore/images/nintendologo.png" alt="Nintendo logo">
+                    <h3>Nintendo</h3>
+                    <p>Creators of the Switch console and iconic gaming franchises loved by millions worldwide.</p>
+                    <a href="https://www.nintendo.com/en-za/" class="btn" target="_blank" rel="noopener noreferrer">Visit nintendo.com</a>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer>
+        <p>&copy; 2026 iTech Gadget Store</p>
+    </footer>
+
+</body>
+</html>
