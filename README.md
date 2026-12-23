@@ -16,6 +16,7 @@ HTML5 and CSS3, with one shared stylesheet and media queries for smaller screens
 ## Run it locally
 
 Download the repository and open `index.html` in a browser.
+https://bongeka-lebohang-zulu.github.io/I-Tech-Gadgets/
 
 ## Limitations
 
